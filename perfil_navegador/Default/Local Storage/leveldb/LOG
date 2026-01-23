@@ -1,3 +1,5 @@
-2026/01/19-22:55:21.855 4e3c Reusing MANIFEST C:\Users\fpont\Desktop\Felipe\vs\perfil_navegador\Default\Local Storage\leveldb/MANIFEST-000001
-2026/01/19-22:55:21.862 4e3c Recovering log #3
-2026/01/19-22:55:21.867 4e3c Reusing old log C:\Users\fpont\Desktop\Felipe\vs\perfil_navegador\Default\Local Storage\leveldb/000003.log 
+2026/01/22-21:10:29.030 30e8 Reusing MANIFEST C:\Users\fpont\Desktop\Felipe\vs\perfil_navegador\Default\Local Storage\leveldb/MANIFEST-000001
+2026/01/22-21:10:29.039 30e8 Recovering log #3
+2026/01/22-21:10:29.044 30e8 Reusing old log C:\Users\fpont\Desktop\Felipe\vs\perfil_navegador\Default\Local Storage\leveldb/000003.log 
+2026/01/22-21:10:55.057 3304 Level-0 table #5: started
+2026/01/22-21:10:55.065 3304 Level-0 table #5: 35291 bytes OK
